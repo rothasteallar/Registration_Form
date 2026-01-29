@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            background-color: #2596be;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 15px;
+        }
+        h1 {
+            text-align: center;
+            color: #028c29d4;
+            margin-bottom: 30px;
+        }
+
+        input[type="submit"] {
+            background-color: #2596be;
+            color: white;
+            padding: 10px 17px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body bgcolor="#2596be">
+    <form action="#" method="post">
+        <table align="center" width="500" cellpadding="10" color="write">
+            <tr>
+                <td colspan="2" align="center">
+                    <h1>Student Registration Form</h1>
+                </td>
+            </tr>
+            <tr>
+                <td>Student Name:</td> 
+                <td>
+                    <input type="text" name="firstname" required size="26" placeholder="Firstname">
+                    --
+                    <input type="text" name="lastname" required size="26" placeholder="Lastname">
+                </td>
+            </tr>
+            <tr>
+                <td>Date of birth:</td>
+                <td>
+                    <input type="date" name="birthday" required>
+                </td>
+            </tr>
+            <tr>
+                <td>Mobile Number:</td>
+                <td>
+                    <input type="text" size="1" value="+885" name="region-number" required>
+                    --
+                    <input type="text" size="51" name="mobile-number" required>
+                </td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td>
+                    <input type="email" size="60" name="email" required>
+                </td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password" size="60" name="password" required></td>
+            </tr>
+            <tr>
+                <td>Confirm Password:</td>
+                <td>
+                    <input type="password" size="60" name="confirmpassword" required>
+                </td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" size="3" name="gender" required> Male
+                    <input type="radio" size="3" name="gender" required> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Department:</td>
+                <td>
+                    <input type="radio" name="department"> Computer Science
+                    <input type="radio" name="department"> Telecommunication and Networking
+                    <input type="radio" name="department"> Digital Business
+                </td>
+            </tr>
+            <tr>
+                <td>Specialization:</td>
+                <td>
+                    <select name="specialize" required>
+                        <option selected disabled>-----------------------------Select A Major-----------------------------</option>
+                        <option>Software Engineering</option>
+                        <option>Data Science</option>
+                        <option>Network Engineering</option>
+                        <option>Cyber Security</option>
+                        <option>e-Commerce</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>City/Province:</td>
+                <td>
+                    <select name="province" required>
+                        <option value="" disabled selected>Select Province</option>
+                        <option value="phnom_penh">Phnom Penh</option>
+                        <option value="banteay_meanchey">Banteay Meanchey</option>
+                        <option value="battambang">Battambang</option>
+                        <option value="kampong_cham">Kampong Cham</option>
+                        <option value="kampong_chhnang">Kampong Chhnang</option>
+                        <option value="kampong_speu">Kampong Speu</option>
+                        <option value="kampong_thom">Kampong Thom</option>
+                        <option value="kampot">Kampot</option>
+                        <option value="kandal">Kandal</option>
+                        <option value="kep">Kep</option>
+                        <option value="koh_kong">Koh Kong</option>
+                        <option value="kratie">Kratié</option>
+                        <option value="mondulkiri">Mondulkiri</option>
+                        <option value="oddar_meanchey">Oddar Meanchey</option>
+                        <option value="pailin">Pailin</option>
+                        <option value="preah_sihanouk">Preah Sihanouk</option>
+                        <option value="preah_vihear">Preah Vihear</option>
+                        <option value="prey_veng">Prey Veng</option>
+                        <option value="pursat">Pursat</option>
+                        <option value="ratanakiri">Ratanakiri</option>
+                        <option value="siem_reap">Siem Reap</option>
+                        <option value="stung_treng">Stung Treng</option>
+                        <option value="svay_rieng">Svay Rieng</option>
+                        <option value="takeo">Takéo</option>
+                        <option value="tboung_khmum">Tboung Khmum</option>
+                        </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea cols="57" rows="5" placeholder="Enter your detail address here, please!"></textarea></td>            </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" size="15" value="Register Now" color="green">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+</body>
+</html>
